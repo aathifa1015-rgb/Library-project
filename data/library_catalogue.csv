@@ -1,121 +1,121 @@
-book_id	title	author	subject	level	copies_available	shelf
-B001	Database System Concepts	Abraham Silberschatz, Henry F. Korth, S. Sudarshan	DBMS	Beginner	1	B-04
-B002	Fundamentals of Database Systems	Ramez Elmasri, Shamkant B. Navathe	DBMS	Intermediate	2	C-07
-B003	Database Management Systems	Raghu Ramakrishnan, Johannes Gehrke	DBMS	Intermediate	3	D-10
-B004	An Introduction to Database Systems	C. J. Date	DBMS	Advanced	4	E-13
-B005	SQL: The Complete Reference	James R. Groff, Paul N. Weinberg	DBMS	Beginner	5	A-16
-B006	Learning SQL	Alan Beaulieu	DBMS	Beginner	0	B-19
-B007	SQL in 10 Minutes, Sams Teach Yourself	Ben Forta	DBMS	Beginner	1	C-02
-B008	Beginning SQL Queries	Clare Churcher	DBMS	Beginner	2	D-05
-B009	Data Mining: Concepts and Techniques	Jiawei Han, Micheline Kamber, Jian Pei	DBMS	Advanced	3	E-08
-B010	Database Design for Mere Mortals	Michael J. Hernandez	DBMS	Beginner	4	A-11
-B011	Python Crash Course	Eric Matthes	Programming	Beginner	5	B-14
-B012	Automate the Boring Stuff with Python	Al Sweigart	Programming	Beginner	0	C-17
-B013	Learning Python	Mark Lutz	Programming	Intermediate	1	D-20
-B014	Think Python	Allen B. Downey	Programming	Beginner	2	E-03
-B015	Python Programming: An Introduction to Computer Science	John Zelle	Programming	Beginner	3	A-06
-B016	Effective Python	Brett Slatkin	Programming	Advanced	4	B-09
-B017	Fluent Python	Luciano Ramalho	Programming	Advanced	5	C-12
-B018	Eloquent JavaScript	Marijn Haverbeke	Programming	Intermediate	0	D-15
-B019	Java: The Complete Reference	Herbert Schildt	Programming	Beginner	1	E-18
-B020	The C Programming Language	Brian W. Kernighan, Dennis M. Ritchie	Programming	Intermediate	2	A-01
-B021	C Programming: A Modern Approach	K. N. King	Programming	Beginner	3	B-04
-B022	Let Us C	Yashavant Kanetkar	Programming	Beginner	4	C-07
-B023	Programming in C	Stephen G. Kochan	Programming	Beginner	5	D-10
-B024	Clean Code	Robert C. Martin	Programming	Advanced	0	E-13
-B025	The Pragmatic Programmer	Andrew Hunt, David Thomas	Programming	Advanced	1	A-16
-B026	Operating System Concepts	Abraham Silberschatz, Peter B. Galvin, Greg Gagne	OS	Intermediate	2	B-19
-B027	Modern Operating Systems	Andrew S. Tanenbaum, Herbert Bos	OS	Advanced	3	C-02
-B028	Operating Systems: Internals and Design Principles	William Stallings	OS	Advanced	4	D-05
-B029	Operating Systems: Three Easy Pieces	Remzi H. Arpaci-Dusseau, Andrea C. Arpaci-Dusseau	OS	Intermediate	5	E-08
-B030	Computer Networks	Andrew S. Tanenbaum, David J. Wetherall	Networking	Intermediate	0	A-11
-B031	Data and Computer Communications	William Stallings	Networking	Advanced	1	B-14
-B032	Computer Networking: A Top-Down Approach	James F. Kurose, Keith W. Ross	Networking	Intermediate	2	C-17
-B033	Computer Networks: A Systems Approach	Larry L. Peterson, Bruce S. Davie	Networking	Advanced	3	D-20
-B034	Data Communications and Networking	Behrouz A. Forouzan	Networking	Beginner	4	E-03
-B035	Network+ Guide to Networks	Jill West, Tamara Dean, Jean Andrews	Networking	Beginner	5	A-06
-B036	Digital Design	M. Morris Mano, Michael D. Ciletti	Digital Electronics	Intermediate	0	B-09
-B037	Digital Fundamentals	Thomas L. Floyd	Digital Electronics	Beginner	1	C-12
-B038	Digital Electronics: Principles and Applications	Roger L. Tokheim	Digital Electronics	Beginner	2	D-15
-B039	Fundamentals of Digital Logic with Verilog Design	Stephen Brown, Zvonko Vranesic	Digital Electronics	Advanced	3	E-18
-B040	Digital Systems: Principles and Applications	Ronald J. Tocci, Neal S. Widmer, Gregory L. Moss	Digital Electronics	Intermediate	4	A-01
-B041	Microelectronic Circuits	Adel S. Sedra, Kenneth C. Smith	Electronics	Advanced	5	B-04
-B042	Electronic Devices and Circuit Theory	Robert L. Boylestad, Louis Nashelsky	Electronics	Intermediate	0	C-07
-B043	Electronic Devices and Circuits	David A. Bell	Electronics	Beginner	1	D-10
-B044	The Art of Electronics	Paul Horowitz, Winfield Hill	Electronics	Advanced	2	E-13
-B045	Basic Electronics	B. L. Theraja	Electronics	Beginner	3	A-16
-B046	Principles of Electronics	V. K. Mehta, Rohit Mehta	Electronics	Beginner	4	B-19
-B047	Op-Amps and Linear Integrated Circuits	Ramakanth A. Gayakwad	Electronics	Intermediate	5	C-02
-B048	Electronic Communication Systems	George Kennedy, Bernard Davis	Communication Systems	Intermediate	0	D-05
-B049	Modern Digital and Analog Communication Systems	B. P. Lathi, Zhi Ding	Communication Systems	Advanced	1	E-08
-B050	Communication Systems	Simon Haykin, Michael Moher	Communication Systems	Advanced	2	A-11
-B051	Principles of Communication Systems	Herbert Taub, Donald L. Schilling, Goutam Saha	Communication Systems	Intermediate	3	B-14
-B052	Digital Communications	John G. Proakis, Masoud Salehi	Communication Systems	Advanced	4	C-17
-B053	Wireless Communications	Andrea Goldsmith	Communication Systems	Advanced	5	D-20
-B054	Signals and Systems	Alan V. Oppenheim, Alan S. Willsky, S. Hamid Nawab	Signals and Systems	Advanced	0	E-03
-B055	Signals and Systems	Simon Haykin, Barry Van Veen	Signals and Systems	Intermediate	1	A-06
-B056	Linear Systems and Signals	B. P. Lathi	Signals and Systems	Intermediate	2	B-09
-B057	Control Systems Engineering	Norman S. Nise	Control Systems	Intermediate	3	C-12
-B058	Modern Control Engineering	Katsuhiko Ogata	Control Systems	Advanced	4	D-15
-B059	Automatic Control Systems	Benjamin C. Kuo, Farid Golnaraghi	Control Systems	Advanced	5	E-18
-B060	Introduction to Robotics	John J. Craig	Robotics	Intermediate	0	A-01
-B061	Robotics: Modelling, Planning and Control	Bruno Siciliano, Lorenzo Sciavicco, Luigi Villani, Giuseppe Oriolo	Robotics	Advanced	1	B-04
-B062	Artificial Intelligence: A Modern Approach	Stuart Russell, Peter Norvig	Artificial Intelligence	Advanced	2	C-07
-B063	Artificial Intelligence	Elaine Rich, Kevin Knight, Shivashankar B. Nair	Artificial Intelligence	Intermediate	3	D-10
-B064	Hands-On Machine Learning with Scikit-Learn, Keras, and TensorFlow	AurÃ©lien GÃ©ron	Artificial Intelligence	Intermediate	4	E-13
-B065	Pattern Recognition and Machine Learning	Christopher M. Bishop	Artificial Intelligence	Advanced	5	A-16
-B066	Deep Learning	Ian Goodfellow, Yoshua Bengio, Aaron Courville	Artificial Intelligence	Advanced	0	B-19
-B067	Introduction to Machine Learning	Ethem Alpaydin	Artificial Intelligence	Intermediate	1	C-02
-B068	Computer Organization and Design	David A. Patterson, John L. Hennessy	Computer Organization	Intermediate	2	D-05
-B069	Computer Architecture: A Quantitative Approach	John L. Hennessy, David A. Patterson	Computer Organization	Advanced	3	E-08
-B070	Structured Computer Organization	Andrew S. Tanenbaum, Todd Austin	Computer Organization	Intermediate	4	A-11
-B071	The Elements of Computing Systems	Noam Nisan, Shimon Schocken	Computer Organization	Beginner	5	B-14
-B072	Discrete Mathematics and Its Applications	Kenneth H. Rosen	Mathematics	Intermediate	0	C-17
-B073	Discrete Mathematical Structures	Bernard Kolman, Robert C. Busby, Sharon Cutler Ross	Mathematics	Beginner	1	D-20
-B074	Engineering Mathematics	B. S. Grewal	Mathematics	Intermediate	2	E-03
-B075	Advanced Engineering Mathematics	Erwin Kreyszig	Mathematics	Advanced	3	A-06
-B076	Higher Engineering Mathematics	B. V. Ramana	Mathematics	Intermediate	4	B-09
-B077	Calculus	James Stewart	Mathematics	Beginner	5	C-12
-B078	Thomas' Calculus	George B. Thomas, Maurice D. Weir, Joel R. Hass	Mathematics	Intermediate	0	D-15
-B079	University Physics	Hugh D. Young, Roger A. Freedman	Physics	Intermediate	1	E-18
-B080	Fundamentals of Physics	David Halliday, Robert Resnick, Jearl Walker	Physics	Intermediate	2	A-01
-B081	Concepts of Physics, Volume 1	H. C. Verma	Physics	Beginner	3	B-04
-B082	Concepts of Physics, Volume 2	H. C. Verma	Physics	Intermediate	4	C-07
-B083	Introduction to Electrodynamics	David J. Griffiths	Physics	Advanced	5	D-10
-B084	Engineering Circuit Analysis	William H. Hayt, Jack E. Kemmerly, Steven M. Durbin	Electrical Circuits	Intermediate	0	E-13
-B085	Fundamentals of Electric Circuits	Charles K. Alexander, Matthew N. O. Sadiku	Electrical Circuits	Beginner	1	A-16
-B086	Electric Circuits	James W. Nilsson, Susan A. Riedel	Electrical Circuits	Intermediate	2	B-19
-B087	Basic Electrical Engineering	D. P. Kothari, I. J. Nagrath	Electrical Engineering	Beginner	3	C-02
-B088	Electrical Machinery	P. S. Bimbhra	Electrical Engineering	Intermediate	4	D-05
-B089	Power System Analysis	John J. Grainger, William D. Stevenson	Electrical Engineering	Advanced	5	E-08
-B090	Renewable Energy: Power for a Sustainable Future	Godfrey Boyle	Energy	Intermediate	0	A-11
-B091	Introduction to Algorithms	Thomas H. Cormen, Charles E. Leiserson, Ronald L. Rivest, Clifford Stein	Algorithms	Advanced	1	B-14
-B092	Algorithms	Robert Sedgewick, Kevin Wayne	Algorithms	Intermediate	2	C-17
-B093	Data Structures and Algorithm Analysis in C++	Mark Allen Weiss	Data Structures	Intermediate	3	D-20
-B094	Data Structures Using C	Reema Thareja	Data Structures	Beginner	4	E-03
-B095	The Algorithm Design Manual	Steven S. Skiena	Algorithms	Advanced	5	A-06
-B096	Computer Science: An Overview	J. Glenn Brookshear, Dennis Brylow	Computer Science	Beginner	0	B-09
-B097	Computer Security: Principles and Practice	William Stallings, Lawrie Brown	Cybersecurity	Intermediate	1	C-12
-B098	Security Engineering	Ross Anderson	Cybersecurity	Advanced	2	D-15
-B099	Cryptography and Network Security	William Stallings	Cybersecurity	Intermediate	3	E-18
-B100	Web Technologies	Uttam K. Roy	Web Development	Beginner	4	A-01
-B101	HTML and CSS: Design and Build Websites	Jon Duckett	Web Development	Beginner	5	B-04
-B102	Learning Web Design	Jennifer Niederst Robbins	Web Development	Beginner	0	C-07
-B103	Software Engineering	Ian Sommerville	Software Engineering	Intermediate	1	D-10
-B104	Software Engineering: A Practitioner's Approach	Roger S. Pressman, Bruce R. Maxim	Software Engineering	Advanced	2	E-13
-B105	The Mythical Man-Month	Frederick P. Brooks Jr.	Software Engineering	Advanced	3	A-16
-B106	Head First Design Patterns	Eric Freeman, Elisabeth Robson	Software Engineering	Intermediate	4	B-19
-B107	Computer Graphics: Principles and Practice	John F. Hughes et al.	Computer Graphics	Advanced	5	C-02
-B108	Computer Graphics with OpenGL	Donald Hearn, M. Pauline Baker, Warren Carithers	Computer Graphics	Intermediate	0	D-05
-B109	Digital Image Processing	Rafael C. Gonzalez, Richard E. Woods	Image Processing	Advanced	1	E-08
-B110	Fundamentals of Digital Image Processing	Anil K. Jain	Image Processing	Intermediate	2	A-11
-B111	Introduction to Information Retrieval	Christopher D. Manning, Prabhakar Raghavan, Hinrich SchÃ¼tze	Information Retrieval	Advanced	3	B-14
-B112	Management Information Systems	Kenneth C. Laudon, Jane P. Laudon	Information Systems	Beginner	4	C-17
-B113	Data Science from Scratch	Joel Grus	Data Science	Beginner	5	D-20
-B114	R for Data Science	Hadley Wickham, Garrett Grolemund	Data Science	Intermediate	0	E-03
-B115	Practical Statistics for Data Scientists	Peter Bruce, Andrew Bruce, Peter Gedeck	Data Science	Intermediate	1	A-06
-B116	The Design of Everyday Things	Don Norman	Design	Beginner	2	B-09
-B117	The Innovators	Walter Isaacson	Technology	Beginner	3	C-12
-B118	Code: The Hidden Language of Computer Hardware and Software	Charles Petzold	Computer Science	Beginner	4	D-15
-B119	Computer Systems: A Programmer's Perspective	Randal E. Bryant, David R. O'Hallaron	Computer Systems	Advanced	5	E-18
-B120	Compilers: Principles, Techniques, and Tools	Alfred V. Aho, Monica S. Lam, Ravi Sethi, Jeffrey D. Ullman	Compiler Design	Advanced	0	A-01
+﻿book_id,title,author,subject,level,copies_available,shelf
+B001,Database System Concepts,"Abraham Silberschatz, Henry F. Korth, S. Sudarshan",DBMS,Beginner,1,B-04
+B002,Fundamentals of Database Systems,"Ramez Elmasri, Shamkant B. Navathe",DBMS,Intermediate,2,C-07
+B003,Database Management Systems,"Raghu Ramakrishnan, Johannes Gehrke",DBMS,Intermediate,3,D-10
+B004,An Introduction to Database Systems,C. J. Date,DBMS,Advanced,4,E-13
+B005,SQL: The Complete Reference,"James R. Groff, Paul N. Weinberg",DBMS,Beginner,5,A-16
+B006,Learning SQL,Alan Beaulieu,DBMS,Beginner,0,B-19
+B007,"SQL in 10 Minutes, Sams Teach Yourself",Ben Forta,DBMS,Beginner,1,C-02
+B008,Beginning SQL Queries,Clare Churcher,DBMS,Beginner,2,D-05
+B009,Data Mining: Concepts and Techniques,"Jiawei Han, Micheline Kamber, Jian Pei",DBMS,Advanced,3,E-08
+B010,Database Design for Mere Mortals,Michael J. Hernandez,DBMS,Beginner,4,A-11
+B011,Python Crash Course,Eric Matthes,Programming,Beginner,5,B-14
+B012,Automate the Boring Stuff with Python,Al Sweigart,Programming,Beginner,0,C-17
+B013,Learning Python,Mark Lutz,Programming,Intermediate,1,D-20
+B014,Think Python,Allen B. Downey,Programming,Beginner,2,E-03
+B015,Python Programming: An Introduction to Computer Science,John Zelle,Programming,Beginner,3,A-06
+B016,Effective Python,Brett Slatkin,Programming,Advanced,4,B-09
+B017,Fluent Python,Luciano Ramalho,Programming,Advanced,5,C-12
+B018,Eloquent JavaScript,Marijn Haverbeke,Programming,Intermediate,0,D-15
+B019,Java: The Complete Reference,Herbert Schildt,Programming,Beginner,1,E-18
+B020,The C Programming Language,"Brian W. Kernighan, Dennis M. Ritchie",Programming,Intermediate,2,A-01
+B021,C Programming: A Modern Approach,K. N. King,Programming,Beginner,3,B-04
+B022,Let Us C,Yashavant Kanetkar,Programming,Beginner,4,C-07
+B023,Programming in C,Stephen G. Kochan,Programming,Beginner,5,D-10
+B024,Clean Code,Robert C. Martin,Programming,Advanced,0,E-13
+B025,The Pragmatic Programmer,"Andrew Hunt, David Thomas",Programming,Advanced,1,A-16
+B026,Operating System Concepts,"Abraham Silberschatz, Peter B. Galvin, Greg Gagne",OS,Intermediate,2,B-19
+B027,Modern Operating Systems,"Andrew S. Tanenbaum, Herbert Bos",OS,Advanced,3,C-02
+B028,Operating Systems: Internals and Design Principles,William Stallings,OS,Advanced,4,D-05
+B029,Operating Systems: Three Easy Pieces,"Remzi H. Arpaci-Dusseau, Andrea C. Arpaci-Dusseau",OS,Intermediate,5,E-08
+B030,Computer Networks,"Andrew S. Tanenbaum, David J. Wetherall",Networking,Intermediate,0,A-11
+B031,Data and Computer Communications,William Stallings,Networking,Advanced,1,B-14
+B032,Computer Networking: A Top-Down Approach,"James F. Kurose, Keith W. Ross",Networking,Intermediate,2,C-17
+B033,Computer Networks: A Systems Approach,"Larry L. Peterson, Bruce S. Davie",Networking,Advanced,3,D-20
+B034,Data Communications and Networking,Behrouz A. Forouzan,Networking,Beginner,4,E-03
+B035,Network+ Guide to Networks,"Jill West, Tamara Dean, Jean Andrews",Networking,Beginner,5,A-06
+B036,Digital Design,"M. Morris Mano, Michael D. Ciletti",Digital Electronics,Intermediate,0,B-09
+B037,Digital Fundamentals,Thomas L. Floyd,Digital Electronics,Beginner,1,C-12
+B038,Digital Electronics: Principles and Applications,Roger L. Tokheim,Digital Electronics,Beginner,2,D-15
+B039,Fundamentals of Digital Logic with Verilog Design,"Stephen Brown, Zvonko Vranesic",Digital Electronics,Advanced,3,E-18
+B040,Digital Systems: Principles and Applications,"Ronald J. Tocci, Neal S. Widmer, Gregory L. Moss",Digital Electronics,Intermediate,4,A-01
+B041,Microelectronic Circuits,"Adel S. Sedra, Kenneth C. Smith",Electronics,Advanced,5,B-04
+B042,Electronic Devices and Circuit Theory,"Robert L. Boylestad, Louis Nashelsky",Electronics,Intermediate,0,C-07
+B043,Electronic Devices and Circuits,David A. Bell,Electronics,Beginner,1,D-10
+B044,The Art of Electronics,"Paul Horowitz, Winfield Hill",Electronics,Advanced,2,E-13
+B045,Basic Electronics,B. L. Theraja,Electronics,Beginner,3,A-16
+B046,Principles of Electronics,"V. K. Mehta, Rohit Mehta",Electronics,Beginner,4,B-19
+B047,Op-Amps and Linear Integrated Circuits,Ramakanth A. Gayakwad,Electronics,Intermediate,5,C-02
+B048,Electronic Communication Systems,"George Kennedy, Bernard Davis",Communication Systems,Intermediate,0,D-05
+B049,Modern Digital and Analog Communication Systems,"B. P. Lathi, Zhi Ding",Communication Systems,Advanced,1,E-08
+B050,Communication Systems,"Simon Haykin, Michael Moher",Communication Systems,Advanced,2,A-11
+B051,Principles of Communication Systems,"Herbert Taub, Donald L. Schilling, Goutam Saha",Communication Systems,Intermediate,3,B-14
+B052,Digital Communications,"John G. Proakis, Masoud Salehi",Communication Systems,Advanced,4,C-17
+B053,Wireless Communications,Andrea Goldsmith,Communication Systems,Advanced,5,D-20
+B054,Signals and Systems,"Alan V. Oppenheim, Alan S. Willsky, S. Hamid Nawab",Signals and Systems,Advanced,0,E-03
+B055,Signals and Systems,"Simon Haykin, Barry Van Veen",Signals and Systems,Intermediate,1,A-06
+B056,Linear Systems and Signals,B. P. Lathi,Signals and Systems,Intermediate,2,B-09
+B057,Control Systems Engineering,Norman S. Nise,Control Systems,Intermediate,3,C-12
+B058,Modern Control Engineering,Katsuhiko Ogata,Control Systems,Advanced,4,D-15
+B059,Automatic Control Systems,"Benjamin C. Kuo, Farid Golnaraghi",Control Systems,Advanced,5,E-18
+B060,Introduction to Robotics,John J. Craig,Robotics,Intermediate,0,A-01
+B061,"Robotics: Modelling, Planning and Control","Bruno Siciliano, Lorenzo Sciavicco, Luigi Villani, Giuseppe Oriolo",Robotics,Advanced,1,B-04
+B062,Artificial Intelligence: A Modern Approach,"Stuart Russell, Peter Norvig",Artificial Intelligence,Advanced,2,C-07
+B063,Artificial Intelligence,"Elaine Rich, Kevin Knight, Shivashankar B. Nair",Artificial Intelligence,Intermediate,3,D-10
+B064,"Hands-On Machine Learning with Scikit-Learn, Keras, and TensorFlow",Aurélien Géron,Artificial Intelligence,Intermediate,4,E-13
+B065,Pattern Recognition and Machine Learning,Christopher M. Bishop,Artificial Intelligence,Advanced,5,A-16
+B066,Deep Learning,"Ian Goodfellow, Yoshua Bengio, Aaron Courville",Artificial Intelligence,Advanced,0,B-19
+B067,Introduction to Machine Learning,Ethem Alpaydin,Artificial Intelligence,Intermediate,1,C-02
+B068,Computer Organization and Design,"David A. Patterson, John L. Hennessy",Computer Organization,Intermediate,2,D-05
+B069,Computer Architecture: A Quantitative Approach,"John L. Hennessy, David A. Patterson",Computer Organization,Advanced,3,E-08
+B070,Structured Computer Organization,"Andrew S. Tanenbaum, Todd Austin",Computer Organization,Intermediate,4,A-11
+B071,The Elements of Computing Systems,"Noam Nisan, Shimon Schocken",Computer Organization,Beginner,5,B-14
+B072,Discrete Mathematics and Its Applications,Kenneth H. Rosen,Mathematics,Intermediate,0,C-17
+B073,Discrete Mathematical Structures,"Bernard Kolman, Robert C. Busby, Sharon Cutler Ross",Mathematics,Beginner,1,D-20
+B074,Engineering Mathematics,B. S. Grewal,Mathematics,Intermediate,2,E-03
+B075,Advanced Engineering Mathematics,Erwin Kreyszig,Mathematics,Advanced,3,A-06
+B076,Higher Engineering Mathematics,B. V. Ramana,Mathematics,Intermediate,4,B-09
+B077,Calculus,James Stewart,Mathematics,Beginner,5,C-12
+B078,Thomas' Calculus,"George B. Thomas, Maurice D. Weir, Joel R. Hass",Mathematics,Intermediate,0,D-15
+B079,University Physics,"Hugh D. Young, Roger A. Freedman",Physics,Intermediate,1,E-18
+B080,Fundamentals of Physics,"David Halliday, Robert Resnick, Jearl Walker",Physics,Intermediate,2,A-01
+B081,"Concepts of Physics, Volume 1",H. C. Verma,Physics,Beginner,3,B-04
+B082,"Concepts of Physics, Volume 2",H. C. Verma,Physics,Intermediate,4,C-07
+B083,Introduction to Electrodynamics,David J. Griffiths,Physics,Advanced,5,D-10
+B084,Engineering Circuit Analysis,"William H. Hayt, Jack E. Kemmerly, Steven M. Durbin",Electrical Circuits,Intermediate,0,E-13
+B085,Fundamentals of Electric Circuits,"Charles K. Alexander, Matthew N. O. Sadiku",Electrical Circuits,Beginner,1,A-16
+B086,Electric Circuits,"James W. Nilsson, Susan A. Riedel",Electrical Circuits,Intermediate,2,B-19
+B087,Basic Electrical Engineering,"D. P. Kothari, I. J. Nagrath",Electrical Engineering,Beginner,3,C-02
+B088,Electrical Machinery,P. S. Bimbhra,Electrical Engineering,Intermediate,4,D-05
+B089,Power System Analysis,"John J. Grainger, William D. Stevenson",Electrical Engineering,Advanced,5,E-08
+B090,Renewable Energy: Power for a Sustainable Future,Godfrey Boyle,Energy,Intermediate,0,A-11
+B091,Introduction to Algorithms,"Thomas H. Cormen, Charles E. Leiserson, Ronald L. Rivest, Clifford Stein",Algorithms,Advanced,1,B-14
+B092,Algorithms,"Robert Sedgewick, Kevin Wayne",Algorithms,Intermediate,2,C-17
+B093,Data Structures and Algorithm Analysis in C++,Mark Allen Weiss,Data Structures,Intermediate,3,D-20
+B094,Data Structures Using C,Reema Thareja,Data Structures,Beginner,4,E-03
+B095,The Algorithm Design Manual,Steven S. Skiena,Algorithms,Advanced,5,A-06
+B096,Computer Science: An Overview,"J. Glenn Brookshear, Dennis Brylow",Computer Science,Beginner,0,B-09
+B097,Computer Security: Principles and Practice,"William Stallings, Lawrie Brown",Cybersecurity,Intermediate,1,C-12
+B098,Security Engineering,Ross Anderson,Cybersecurity,Advanced,2,D-15
+B099,Cryptography and Network Security,William Stallings,Cybersecurity,Intermediate,3,E-18
+B100,Web Technologies,Uttam K. Roy,Web Development,Beginner,4,A-01
+B101,HTML and CSS: Design and Build Websites,Jon Duckett,Web Development,Beginner,5,B-04
+B102,Learning Web Design,Jennifer Niederst Robbins,Web Development,Beginner,0,C-07
+B103,Software Engineering,Ian Sommerville,Software Engineering,Intermediate,1,D-10
+B104,Software Engineering: A Practitioner's Approach,"Roger S. Pressman, Bruce R. Maxim",Software Engineering,Advanced,2,E-13
+B105,The Mythical Man-Month,Frederick P. Brooks Jr.,Software Engineering,Advanced,3,A-16
+B106,Head First Design Patterns,"Eric Freeman, Elisabeth Robson",Software Engineering,Intermediate,4,B-19
+B107,Computer Graphics: Principles and Practice,John F. Hughes et al.,Computer Graphics,Advanced,5,C-02
+B108,Computer Graphics with OpenGL,"Donald Hearn, M. Pauline Baker, Warren Carithers",Computer Graphics,Intermediate,0,D-05
+B109,Digital Image Processing,"Rafael C. Gonzalez, Richard E. Woods",Image Processing,Advanced,1,E-08
+B110,Fundamentals of Digital Image Processing,Anil K. Jain,Image Processing,Intermediate,2,A-11
+B111,Introduction to Information Retrieval,"Christopher D. Manning, Prabhakar Raghavan, Hinrich Schütze",Information Retrieval,Advanced,3,B-14
+B112,Management Information Systems,"Kenneth C. Laudon, Jane P. Laudon",Information Systems,Beginner,4,C-17
+B113,Data Science from Scratch,Joel Grus,Data Science,Beginner,5,D-20
+B114,R for Data Science,"Hadley Wickham, Garrett Grolemund",Data Science,Intermediate,0,E-03
+B115,Practical Statistics for Data Scientists,"Peter Bruce, Andrew Bruce, Peter Gedeck",Data Science,Intermediate,1,A-06
+B116,The Design of Everyday Things,Don Norman,Design,Beginner,2,B-09
+B117,The Innovators,Walter Isaacson,Technology,Beginner,3,C-12
+B118,Code: The Hidden Language of Computer Hardware and Software,Charles Petzold,Computer Science,Beginner,4,D-15
+B119,Computer Systems: A Programmer's Perspective,"Randal E. Bryant, David R. O'Hallaron",Computer Systems,Advanced,5,E-18
+B120,"Compilers: Principles, Techniques, and Tools","Alfred V. Aho, Monica S. Lam, Ravi Sethi, Jeffrey D. Ullman",Compiler Design,Advanced,0,A-01
